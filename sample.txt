@@ -1,0 +1,5 @@
+
+Welcome to Mini Git Version Control System.
+
+This is my first program file.
+I am learning Tcl programming.
